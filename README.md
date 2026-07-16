@@ -127,8 +127,6 @@ Brazilian-Ecommerce-Analytics/
 ├── sql/
 │   └── analysis_queries.sql
 │
-├── reports/
-│
 ├── README.md
 └── requirements.txt
 ```
